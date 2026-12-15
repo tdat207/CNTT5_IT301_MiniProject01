@@ -1,6 +1,6 @@
 # PHÂN TÍCH VÀ THIẾT KẾ – MINI PROJECT VOLTGO STATION
 
-- **Họ tên:** Trần Thành Đạt
+- **Họ tên:** Trịnh Huy Đại
 - **Lớp:** CNTT5
 - **Link repository:** https://github.com/tdat207/CNTT5_IT301_MiniProject01
 - **Máy đo (CPU, hệ điều hành) và phiên bản Python:** Windows AMD64, Python 3.14.5
